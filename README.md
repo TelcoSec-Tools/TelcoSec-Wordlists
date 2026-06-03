@@ -9,7 +9,7 @@ A comprehensive, curated repository of telecommunications-focused security wordl
 
 ---
 
-## 🎓 TelcoSec Academy
+## TelcoSec Academy
 
 Accelerate your cellular security engineering skills with structured, hands-on training from the industry experts. Master 5G Core, SS7/Diameter signalling, and RAN air interface vulnerabilities using virtual lab sandboxes.
 
@@ -18,58 +18,47 @@ Accelerate your cellular security engineering skills with structured, hands-on t
 
 ---
 
-## 🌐 TelcoSec Community Hub
+## TelcoSec Community Hub
 
 The central gathering place for mobile security researchers. Connect, collaborate, and access our platforms:
 
 *   **Central Hub Portal**: [community.telcosec.net](https://community.telcosec.net/)
-*   **💬 Discord Server**: Join our active discussions and lab setups on [Discord](https://discord.gg/RykzXTQFXF)
-*   **✉️ Technical Substack**: Subscribe to monthly technical cellular security advisories at [TelcoSec Substack](https://telcosec.substack.com/)
-*   **📺 YouTube Channel**: Watch lab walkthroughs and tutorials on [YouTube](https://www.youtube.com/@Telecom-Security)
-*   **🚩 CTF Platform**: Test your cellular auditing skills on our [CTF Portal](https://ctf.telcosec.net/)
-*   **🛠️ Calculators & Tools**: Access online cellular protocol calculators at [calculators.telcosec.net](https://calculators.telcosec.net/) and tools at [tools.telcosec.net](https://tools.telcosec.net/)
-*   **🔗 Official Updates**: Follow us on [LinkedIn](https://www.linkedin.com/company/telco-sec) and connect with the founder [Ruben Silva](https://www.linkedin.com/in/ruben-silva85/)
-*   **🐙 Open-Source Projects**: Check out our code repositories at [GitHub (TelcoSec)](https://github.com/TelcoSec) and [GitHub (TelcoSec Labs)](https://github.com/TelcoSec-Labs)
+*   **Discord Server**: Join our active discussions and lab setups on [Discord](https://discord.gg/RykzXTQFXF)
+*   **Technical Substack**: Subscribe to monthly technical cellular security advisories at [TelcoSec Substack](https://telcosec.substack.com/)
+*   **YouTube Channel**: Watch lab walkthroughs and tutorials on [YouTube](https://www.youtube.com/@Telecom-Security)
+*   **CTF Platform**: Test your cellular auditing skills on our [CTF Portal](https://ctf.telcosec.net/)
+*   **Calculators & Tools**: Access online cellular protocol calculators at [calculators.telcosec.net](https://calculators.telcosec.net/) and tools at [tools.telcosec.net](https://tools.telcosec.net/)
+*   **Official Updates**: Follow us on [LinkedIn](https://www.linkedin.com/company/telco-sec) and connect with the founder [Ruben Silva](https://www.linkedin.com/in/ruben-silva85/)
+*   **Open-Source Projects**: Check out our code repositories at [GitHub (TelcoSec)](https://github.com/TelcoSec) and [GitHub (TelcoSec Labs)](https://github.com/TelcoSec-Labs)
 
 ---
 
-## Repository Structure
 
-The wordlists and scripts are organized into the following categories:
 
-```
-├── apns/                      # Access Point Names for mobile network auditing
-│   ├── apn-global-common.txt  # Most common global APNs
-│   ├── apn-operators.txt      # Operator-specific APN naming conventions
-│   └── apn-iot-m2m.txt        # APNs dedicated to IoT/M2M and industrial cellular devices
-├── credentials/               # Default credentials for telco infrastructure
-│   ├── core-network.txt       # 5G/4G core elements (AMF, SMF, MME, HSS, etc.)
-│   ├── ran-elements.txt       # Radio Access Network elements (gNB, eNB, Femtocells, RNC)
-│   ├── voip-sip.txt           # SIP Proxies, VoIP Gateways, and IP-PBXs
-│   ├── telco-hardware.csv     # Structured vendor hardware defaults (Ericsson, Huawei, Nokia, ZTE, Cisco)
-│   └── sim/
-│       └── sim-ota-test-keys.txt # Default cryptokeys used in SIM/eSIM OTA servers and cards
-├── protocols/                 # Protocol-specific brute force and discovery lists
-│   ├── sip-extensions.txt     # Common extension numbers/patterns for SIP scanning
-│   ├── sip-usernames.txt      # Typical SIP usernames and service numbers
-│   ├── ussd-shortcodes.txt    # Common USSD / short codes used by carriers
-│   ├── gtp/
-│   │   ├── gtp-ie-fuzzing.txt # Information Element fuzzing payloads for GTP-C
-│   │   └── gtp-teid-bruteforce.txt # Boundary and hex values for TEID brute-force
-│   ├── signaling/
-│   │   ├── diameter-avps.txt  # Command and AVP lists for Diameter interface auditing
-│   │   ├── ss7-global-titles.txt # Typical format variations of Global Titles (GTs)
-│   │   └── ss7-point-codes.txt # OPC/DPC ranges for SS7 routing emulation
-│   └── sms/
-│       ├── smpp-system-ids.txt # Common SMPP system logins and system types
-│       └── sms-pdu-payloads.txt # Silent SMS, Flash SMS, WAP Push, and STK triggers
-├── plmns/                     # Network identifiers for cellular roaming and emulation
-│   ├── mcc-mnc-list.txt       # Combined MCC-MNC combinations (PLMN IDs)
-│   └── imsi-prefixes.txt      # Top operator IMSI prefixes (MCC + MNC)
-└── scripts/                   # Utilities for list generation and processing
-    ├── apn_permutator.py      # Script to generate APN permutations from operator names
-    └── imsi_generator.py      # Script to generate valid IMSI ranges for simulation
-```
+### Wordlist Reference Table
+
+| Category | File Path | Description | Audit Focus |
+| :--- | :--- | :--- | :--- |
+| Access Point Names | [apns/apn-global-common.txt](file:///m:/TelcoSec-Wordlists/apns/apn-global-common.txt) | List of generic and default APNs used globally. | Mobile data routing discovery |
+| Access Point Names | [apns/apn-operators.txt](file:///m:/TelcoSec-Wordlists/apns/apn-operators.txt) | Operator-specific APN domain naming conventions. | Mobile carrier APN mapping |
+| Access Point Names | [apns/apn-iot-m2m.txt](file:///m:/TelcoSec-Wordlists/apns/apn-iot-m2m.txt) | APNs dedicated to cellular IoT and industrial M2M devices. | Cellular IoT infrastructure auditing |
+| Default Credentials | [credentials/core-network.txt](file:///m:/TelcoSec-Wordlists/credentials/core-network.txt) | Default credentials for 5G/4G core elements and network functions. | Core network access control checks |
+| Default Credentials | [credentials/ran-elements.txt](file:///m:/TelcoSec-Wordlists/credentials/ran-elements.txt) | Base station and RAN controller default login combinations. | Radio Access Network auditing |
+| Default Credentials | [credentials/voip-sip.txt](file:///m:/TelcoSec-Wordlists/credentials/voip-sip.txt) | Administrative logins for SIP Proxies, gateways, and PBXs. | VoIP infrastructure auditing |
+| Default Credentials | [credentials/telco-hardware.csv](file:///m:/TelcoSec-Wordlists/credentials/telco-hardware.csv) | Structured default credentials database for vendor hardware. | Telecom hardware hardware audit |
+| Default Credentials | [credentials/sim/sim-ota-test-keys.txt](file:///m:/TelcoSec-Wordlists/credentials/sim/sim-ota-test-keys.txt) | Default cryptokeys used in test SIM/eSIM cards and OTA servers. | SIM/eSIM OTA security testing |
+| Protocol Brute-Force | [protocols/sip-extensions.txt](file:///m:/TelcoSec-Wordlists/protocols/sip-extensions.txt) | Common phone extension layouts for SIP scanning. | SIP extension brute-forcing |
+| Protocol Brute-Force | [protocols/sip-usernames.txt](file:///m:/TelcoSec-Wordlists/protocols/sip-usernames.txt) | Standard SIP service and system usernames. | SIP account brute-forcing |
+| Protocol Brute-Force | [protocols/ussd-shortcodes.txt](file:///m:/TelcoSec-Wordlists/protocols/ussd-shortcodes.txt) | Common carrier and device diagnostics shortcodes. | USSD diagnostic menu discovery |
+| GTP Auditing | [protocols/gtp/gtp-ie-fuzzing.txt](file:///m:/TelcoSec-Wordlists/protocols/gtp/gtp-ie-fuzzing.txt) | Information Element fuzzing payloads for GTP-C packets. | PGW/GGSN parser robustness checks |
+| GTP Auditing | [protocols/gtp/gtp-teid-bruteforce.txt](file:///m:/TelcoSec-Wordlists/protocols/gtp/gtp-teid-bruteforce.txt) | Sequential, boundary, and repeating hex values for TEIDs. | User plane hijacking audits |
+| Signaling Auditing | [protocols/signaling/diameter-avps.txt](file:///m:/TelcoSec-Wordlists/protocols/signaling/diameter-avps.txt) | Commands, realms, and AVP lists for Diameter interface auditing. | Diameter edge/routing agent tests |
+| Signaling Auditing | [protocols/signaling/ss7-global-titles.txt](file:///m:/TelcoSec-Wordlists/protocols/signaling/ss7-global-titles.txt) | Global Title formats and prefixes for routing audits. | SS7 MAP/CAP routing audits |
+| Signaling Auditing | [protocols/signaling/ss7-point-codes.txt](file:///m:/TelcoSec-Wordlists/protocols/signaling/ss7-point-codes.txt) | Point codes in Zone-Area-Member and decimal formats. | SS7 network routing emulation |
+| SMS Auditing | [protocols/sms/smpp-system-ids.txt](file:///m:/TelcoSec-Wordlists/protocols/sms/smpp-system-ids.txt) | Default system logins and system types for SMPP connections. | SMS gateway access control audits |
+| SMS Auditing | [protocols/sms/sms-pdu-payloads.txt](file:///m:/TelcoSec-Wordlists/protocols/sms/sms-pdu-payloads.txt) | PDU payloads including Silent SMS, Flash SMS, and WAP Push. | SMS PDU processing checks |
+| Roaming Identifiers | [plmns/mcc-mnc-list.txt](file:///m:/TelcoSec-Wordlists/plmns/mcc-mnc-list.txt) | Mobile Country Code and Network Code combinations. | PLMN ID validation and simulation |
+| Roaming Identifiers | [plmns/imsi-prefixes.txt](file:///m:/TelcoSec-Wordlists/plmns/imsi-prefixes.txt) | Top operator IMSI prefixes for subscriber routing audits. | HSS lookup routing validation |
 
 ---
 
