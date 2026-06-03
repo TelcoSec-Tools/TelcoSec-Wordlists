@@ -59,6 +59,10 @@ The central gathering place for mobile security researchers. Connect, collaborat
 | SMS Auditing | [protocols/sms/sms-pdu-payloads.txt](file:///m:/TelcoSec-Wordlists/protocols/sms/sms-pdu-payloads.txt) | PDU payloads including Silent SMS, Flash SMS, and WAP Push. | SMS PDU processing checks |
 | Roaming Identifiers | [plmns/mcc-mnc-list.txt](file:///m:/TelcoSec-Wordlists/plmns/mcc-mnc-list.txt) | Mobile Country Code and Network Code combinations. | PLMN ID validation and simulation |
 | Roaming Identifiers | [plmns/imsi-prefixes.txt](file:///m:/TelcoSec-Wordlists/plmns/imsi-prefixes.txt) | Top operator IMSI prefixes for subscriber routing audits. | HSS lookup routing validation |
+| 5G Core Auditing | [protocols/5g/sba-api-endpoints.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/sba-api-endpoints.txt) | 5G Service-Based Architecture REST API paths. | Core NF endpoint discovery |
+| 5G Core Auditing | [protocols/5g/network-slices.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/network-slices.txt) | S-NSSAI identifiers (Slice Service Type and Slice Differentiator). | Slice boundary isolation audits |
+| 5G Core Auditing | [protocols/5g/suci-routing-indicators.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/suci-routing-indicators.txt) | Home Network Routing Indicator (HNRI) parameter combinations. | Subscriber routing and SEPP validation |
+| 5G Core Auditing | [protocols/5g/nas-message-types.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/nas-message-types.txt) | Hex codes for 5G Non-Access Stratum Mobility & Session Management. | Unauthenticated signaling checks |
 
 ---
 
@@ -92,7 +96,6 @@ python scripts/imsi_generator.py --mcc 262 --mnc 01 --start 000000001 --count 10
 | Community Hub | [community.telcosec.net](https://community.telcosec.net/) | Central access point for all community platforms and discussion channels. |
 | Calculators | [calculators.telcosec.net](https://calculators.telcosec.net/) | Interactive tools for parsing and calculating cellular protocol structures. |
 | Tools | [tools.telcosec.net](https://tools.telcosec.net/) | Protocol security analysis and network inspection tools. |
-| VulnDB | [vulndb.telcosec.net](https://vulndb.telcosec.net/) | Telecom-specific vulnerability database and CVE tracking system. |
 | CTF Portal | [ctf.telcosec.net](https://ctf.telcosec.net/) | Capture The Flag platform hosting mobile security challenges. |
 | 3GPP Tracker | [3gpp.telcosec.net](https://3gpp.telcosec.net/) | Real-time monitoring of 3GPP standards, releases, and specifications. |
 | Library | [library.telcosec.net](https://library.telcosec.net/) | A curated repository of whitepapers, standards, and research documents. |
