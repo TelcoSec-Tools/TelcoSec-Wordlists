@@ -13,7 +13,7 @@ A comprehensive, curated repository of telecommunications-focused security wordl
 
 Accelerate your cellular security engineering skills with structured, hands-on training from the industry experts. Master 5G Core, SS7/Diameter signalling, and RAN air interface vulnerabilities using virtual lab sandboxes.
 
-*   **Portal Link**: [app.telcosec.net](https://app.telcosec.net/) (or [academy.telcosec.net](https://academy.telcosec.net/))
+*   **Portal Link**: [app.telcosec.net](https://app.telcosec.net/)
 *   **Start Learning**: Join and access free modules directly at [TelcoSec Register](https://community.telcosec.net/register)
 
 ---
@@ -79,6 +79,24 @@ Generate sequential or randomized IMSIs given an MCC, MNC, and MSIN range for te
 ```bash
 python scripts/imsi_generator.py --mcc 262 --mnc 01 --start 000000001 --count 100 --output test_imsis.txt
 ```
+
+---
+
+## TelcoSec Projects
+
+| Project / Platform | URL | Description |
+| :--- | :--- | :--- |
+| Main Website | [telcosec.net](https://www.telcosec.net/) | News, official research, and main company resources. |
+| Blog | [blog.telcosec.net](https://blog.telcosec.net/) | In-depth mobile network vulnerability research and articles. |
+| Academy | [app.telcosec.net](https://app.telcosec.net/) | Structured training courses and lab environments for signaling and 5G. |
+| Community Hub | [community.telcosec.net](https://community.telcosec.net/) | Central access point for all community platforms and discussion channels. |
+| Calculators | [calculators.telcosec.net](https://calculators.telcosec.net/) | Interactive tools for parsing and calculating cellular protocol structures. |
+| Tools | [tools.telcosec.net](https://tools.telcosec.net/) | Protocol security analysis and network inspection tools. |
+| VulnDB | [vulndb.telcosec.net](https://vulndb.telcosec.net/) | Telecom-specific vulnerability database and CVE tracking system. |
+| CTF Portal | [ctf.telcosec.net](https://ctf.telcosec.net/) | Capture The Flag platform hosting mobile security challenges. |
+| 3GPP Tracker | [3gpp.telcosec.net](https://3gpp.telcosec.net/) | Real-time monitoring of 3GPP standards, releases, and specifications. |
+| Library | [library.telcosec.net](https://library.telcosec.net/) | A curated repository of whitepapers, standards, and research documents. |
+| Portable BTS | [portable-bts.telcosec.net](https://portable-bts.telcosec.net/) | Lab installation guides and resources for portable base stations. |
 
 ---
 
