@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 # TelcoSec Academy - https://app.telcosec.net/
 
 import argparse
