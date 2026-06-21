@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # Format: SST (Slice/Service Type) or SST-SD (Slice Differentiator)
 # SST values (Standardized 3GPP TS 23.501)
 1  # eMBB (enhanced Mobile Broadband)

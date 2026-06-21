@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # Standard German GT Prefixes
 491710000000
 491720000000
@@ -61,7 +62,6 @@ FFFFFFFFFFF
 254
 255
 # Numbering Plan Indicator (NPI) values
-0
 1  # ISDN/Telephony (E.163/E.164)
 2  # Generic Numbering Plan
 3  # Data Numbering Plan (X.121)
@@ -71,7 +71,6 @@ FFFFFFFFFFF
 7  # ISDN Sub-Address
 15 # Reserved
 # Nature of Address Indicator (NAI) values
-0
 1 # Subscriber Number
 2 # Unknown
 3 # National Significant Number

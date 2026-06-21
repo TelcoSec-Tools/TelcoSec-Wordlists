@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # Diameter Command Codes
 257  # Capabilities-Exchange (CER/CEA)
 258  # Re-Auth (RAR/RAA)

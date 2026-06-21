@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # Silent SMS (Type 0 / Ping SMS) - Hexadecimal PDUs
 # Typically sets PID (Protocol Identifier) to 0x40 (64)
 # Format: SCA (Service Center Address) + PDU-Type + MR + DA + PID (40) + DCS + VP + UDL + UD

@@ -53,14 +53,19 @@ def format_file(filepath):
     for line in lines:
         clean_line = line.rstrip()
         if not clean_line:
+            if not final_lines or final_lines[-1] != "":
+                final_lines.append("")
             continue
+            
         if clean_line == HEADER.strip():
             continue
             
-        if clean_line not in seen:
+        if clean_line.startswith("#"):
             final_lines.append(clean_line)
-            # Only add to seen if it's not a category comment that might legitimately repeat (though they shouldn't)
-            seen.add(clean_line)
+        else:
+            if clean_line not in seen:
+                final_lines.append(clean_line)
+                seen.add(clean_line)
 
     with open(filepath, 'w', encoding='utf-8') as f:
         f.write(HEADER)

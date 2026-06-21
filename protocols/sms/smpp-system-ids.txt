@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # Common SMPP System IDs
 smppclient
 smppserver

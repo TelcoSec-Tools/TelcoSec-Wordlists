@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # Common Routing Indicators (Home Network Routing Indicator - HNRI)
 # Format: 4-digit decimal/hex representation
 0000

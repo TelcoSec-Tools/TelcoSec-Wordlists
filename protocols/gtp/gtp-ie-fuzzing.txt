@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # RAT Type fuzzing values (typical range 1-8, 255)
 0
 1
@@ -16,13 +17,6 @@
 254
 255
 # Selection Mode fuzzing values (typical range 0-2, 3)
-0
-1
-2
-3
-4
-5
-255
 # APN Injection / Fuzzing payloads
 internet
 ims
@@ -51,17 +45,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 0ims
 127internet
 # Selection Mode / Context Request fuzzing
-1
-2
-3
-4
-255
 # GTP Cause Code values (testing error handling/responses)
-0
-1
-2
-4
-8
 16
 17
 18
@@ -112,4 +96,3 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 95
 128
 192
-255

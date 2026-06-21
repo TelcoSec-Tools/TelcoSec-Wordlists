@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 {"supi": "imsi-123456789012345' OR 1=1--"}
 {"supi": "imsi-123456789012345\" OR \"1\"=\"1"}
 {"supi": "imsi-999999999999999"}

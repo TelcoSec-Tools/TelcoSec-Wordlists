@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # 5G NAS Message Types (TS 24.501) - Hex values
 # 5GS Mobility Management (5GMM) message types
 41 # Registration Request

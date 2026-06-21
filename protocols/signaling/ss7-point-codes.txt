@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # ITU-T 14-Bit Point Codes (Format: Zone-Area-Member / Decimal)
 0-0-0
 0-0-1
@@ -25,10 +26,6 @@
 7-255-0  # Decimal 16376
 7-255-7  # Decimal 16383 (Max ITU 14-bit value)
 # ANSI 24-Bit Point Codes (Format: Network-Cluster-Member)
-0-0-0
-0-0-1
-0-1-0
-1-0-0
 1-1-1
 2-2-2
 255-255-255

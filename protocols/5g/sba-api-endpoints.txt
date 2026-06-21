@@ -1,5 +1,6 @@
 # TelcoSec Academy - https://app.telcosec.net/
 
+
 # UDM SDM (Subscriber Data Management) endpoints
 /nudm-sdm/v1
 /nudm-sdm/v2
