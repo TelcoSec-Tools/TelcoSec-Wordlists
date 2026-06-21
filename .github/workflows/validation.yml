@@ -1,0 +1,43 @@
+name: Validation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-wordlists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Check Header
+        run: |
+          for file in $(find . -name "*.txt"); do
+            head -n 1 "$file" | grep -q "^# TelcoSec Academy - https://app.telcosec.net/$"
+            if [ $? -ne 0 ]; then
+              echo "Error: Missing or incorrect header in $file"
+              exit 1
+            fi
+          done
+
+      - name: Check Trailing Whitespace
+        run: |
+          for file in $(find . -name "*.txt"); do
+            if grep -q "[[:blank:]]$" "$file"; then
+              echo "Error: Trailing whitespace found in $file"
+              exit 1
+            fi
+          done
+
+      - name: Check for Duplicates
+        run: |
+          for file in $(find . -name "*.txt"); do
+            duplicates=$(grep -v "^#" "$file" | grep -v "^$" | sort | uniq -d)
+            if [ ! -z "$duplicates" ]; then
+              echo "Error: Duplicate entries found in $file:"
+              echo "$duplicates"
+              exit 1
+            fi
+          done

@@ -2,6 +2,10 @@
 
 # TelcoSec Wordlists
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![Discord](https://img.shields.io/discord/1078696803730034688?color=7289da&label=Discord&logo=discord&logoColor=white)](https://discord.gg/RykzXTQFXF)
+
 A comprehensive, curated repository of telecommunications-focused security wordlists, credentials, identifiers, and utility scripts for penetration testers and cellular security researchers auditing RAN (Radio Access Network), Core Networks (5G/4G/3G/2G), IMS/SIP, SIM OTA, and telecom-grade hardware.
 
 > [!WARNING]
@@ -9,12 +13,19 @@ A comprehensive, curated repository of telecommunications-focused security wordl
 
 ---
 
-## TelcoSec Academy
+> [!IMPORTANT]
+> 🎓 **Master Telecom Security with TelcoSec Academy**
+> 
+> Want to move beyond wordlists and learn how to execute real-world attacks against 5G Core, SS7, and RAN infrastructure?
+> 
+> **[TelcoSec Academy](https://app.telcosec.net/)** is the industry's leading platform for hands-on cellular security training. Gain access to virtual lab sandboxes and structured courses led by telecom experts.
+> 
+> 👉 **[Start Learning Today](https://app.telcosec.net/)** | 🆓 **[Try Free Modules](https://community.telcosec.net/register)**
 
-Accelerate your cellular security engineering skills with structured, hands-on training from the industry experts. Master 5G Core, SS7/Diameter signalling, and RAN air interface vulnerabilities using virtual lab sandboxes.
-
-*   **Portal Link**: [app.telcosec.net](https://app.telcosec.net/)
-*   **Start Learning**: Join and access free modules directly at [TelcoSec Register](https://community.telcosec.net/register)
+> [!TIP]
+> 🐧 **The Ultimate Auditing Environment: TelcoChisel OS**
+> 
+> Don't waste time configuring complex telecom tools. **[TelcoChisel OS](https://github.com/TelcoSec/TelcoChiselOS)** is our custom, open-source Linux distribution purpose-built for telecom penetration testers. It comes pre-loaded with every 5G, SS7, and RAN tool you need to maximize the effectiveness of these wordlists!
 
 ---
 
@@ -70,6 +81,7 @@ The central gathering place for mobile security researchers. Connect, collaborat
 | 5G Core Auditing | [protocols/5g/network-slices.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/network-slices.txt) | S-NSSAI identifiers (Slice Service Type and Slice Differentiator). | Slice boundary isolation audits |
 | 5G Core Auditing | [protocols/5g/suci-routing-indicators.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/suci-routing-indicators.txt) | Home Network Routing Indicator (HNRI) parameter combinations. | Subscriber routing and SEPP validation |
 | 5G Core Auditing | [protocols/5g/nas-message-types.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/nas-message-types.txt) | Hex codes for 5G Non-Access Stratum Mobility & Session Management. | Unauthenticated signaling checks |
+| 5G Core Auditing | [protocols/5g/sba-fuzzing-payloads.txt](file:///m:/TelcoSec-Wordlists/protocols/5g/sba-fuzzing-payloads.txt) | JSON body injection and boundary payloads for 5G SBA NFs. | Core NF API fuzzing |
 
 ---
 
@@ -91,6 +103,23 @@ Generate sequential or randomized IMSIs given an MCC, MNC, and MSIN range for te
 python scripts/imsi_generator.py --mcc 262 --mnc 01 --start 000000001 --count 100 --output test_imsis.txt
 ```
 
+### 3. SS7 Point Code Generator
+Generate, convert, and format ITU SS7 Point Codes (Decimal, Hex, Z-A-M).
+
+**Usage:**
+```bash
+python scripts/ss7_point_code_generator.py --zam 2-034-1
+python scripts/ss7_point_code_generator.py --generate --output point_codes.csv
+```
+
+### 4. OpenAPI Endpoint Extractor
+Parse and extract REST API paths directly from 3GPP OpenAPI YAML specifications to maintain the API wordlists.
+
+**Usage:**
+```bash
+python scripts/openapi_endpoint_extractor.py --spec TS29502_Nsmf_PDUSession.yaml --output endpoints.txt
+```
+
 ---
 
 ## TelcoSec Projects
@@ -107,6 +136,17 @@ python scripts/imsi_generator.py --mcc 262 --mnc 01 --start 000000001 --count 10
 | 3GPP Tracker | [3gpp.telcosec.net](https://3gpp.telcosec.net/) | Real-time monitoring of 3GPP standards, releases, and specifications. |
 | Library | [library.telcosec.net](https://library.telcosec.net/) | A curated repository of whitepapers, standards, and research documents. |
 | Portable BTS | [portable-bts.telcosec.net](https://portable-bts.telcosec.net/) | Lab installation guides and resources for portable base stations. |
+| TelcoChisel OS | [github.com/TelcoSec/TelcoChiselOS](https://github.com/TelcoSec/TelcoChiselOS) | Custom Linux distribution purpose-built for telecom security researchers. |
+
+---
+
+## Contributing
+
+We welcome contributions from the telecom security community! If you have payloads, default credentials, or scripts that would benefit researchers, please share them.
+
+1. Review our [Contributing Guidelines](CONTRIBUTING.md) to understand the wordlist formats and standards.
+2. Ensure you adhere to our [Code of Conduct](CODE_OF_CONDUCT.md).
+3. If you find a security issue in the repository, please check our [Security Policy](SECURITY.md).
 
 ---
 

@@ -1,0 +1,23 @@
+name: Release Wordlists
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Create ZIP Archive
+        run: |
+          zip -r telcosec-wordlists-${{ github.ref_name }}.zip apns credentials plmns protocols scripts README.md LICENSE SECURITY.md CONTRIBUTING.md CODE_OF_CONDUCT.md
+          
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: telcosec-wordlists-${{ github.ref_name }}.zip
+          generate_release_notes: true
