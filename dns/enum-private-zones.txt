@@ -1,0 +1,17 @@
+# TelcoSec Academy - https://app.telcosec.net/
+
+e164.arpa
+e164.org
+e164enum.net
+ipx-enum.net
+freenum.org
+e164.info
+enum.3gppnetwork.org
+e164.gprs
+e164.grx
+e164.ipx
+nr-enum.arpa
+carrier-enum.net
+private.enum
+ims.enum
+sip.enum

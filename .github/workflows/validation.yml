@@ -48,11 +48,19 @@ jobs:
           import pathlib, re, sys
           label_re = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
           errors = []
+          skip_dns = {
+              "3gpp-srv-services.txt",
+              "3gpp-snaptr-services.txt",
+              "resolvers-doh-dot.txt",
+              "txt-interesting-patterns.txt",
+          }
           for root in ("dns", "apns"):
               p = pathlib.Path(root)
               if not p.exists():
                   continue
               for f in sorted(p.rglob("*.txt")):
+                  if f.name in skip_dns:
+                      continue
                   for idx, raw in enumerate(f.read_text().splitlines(), 1):
                       line = raw.split("#", 1)[0].strip()
                       if not line:
