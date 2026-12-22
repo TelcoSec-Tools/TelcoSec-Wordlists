@@ -1,0 +1,8 @@
+# TelcoSec Academy - https://app.telcosec.net/
+# 3GPP TS 29.573 SEPP N32-c / N32-f Endpoints
+/n32c-handshake/v1/exchange-capability # N32-c Security Capability Exchange
+/n32c-handshake/v1/exchange-params # N32-c Parameter Exchange
+/n32c-handshake/v1/n32f-error # N32-c Error Report
+/n32c-handshake/v1/n32f-terminate # N32-c Context Termination
+/n32f-process/v1/n32f-process # N32-f JOSE Protected Forwarding
+/.well-known/oauth-authorization-server # OAuth2 / NRF Metadata

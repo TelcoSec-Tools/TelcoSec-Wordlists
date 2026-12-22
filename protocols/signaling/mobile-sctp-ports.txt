@@ -1,0 +1,28 @@
+# TelcoSec Academy - https://app.telcosec.net/
+# Common Telecom SCTP Signaling Ports
+2123 # GTP-C v2
+2904 # M2UA
+2905 # M3UA
+2906 # IUA
+2907 # SUA
+2908 # V5UA
+2909 # DUA
+3386 # GTP-C v1
+3868 # Diameter
+3869 # Diameter-TLS
+5000 # WebRTC/SCTP
+5001 # WebRTC/SCTP
+5834 # SCTP/FTP
+6704 # SCTP/HTTP
+6705 # SCTP/HTTPS
+9899 # SCTP/SSH
+14001 # SUA (alternative)
+36412 # S1AP (LTE MME-eNodeB)
+36421 # M2AP (LTE MCE-eNodeB)
+36422 # X2AP (LTE EN-DC)
+36443 # M3AP (LTE MME-MCE)
+37464 # E2AP (OpenRAN Near-RT RIC)
+38412 # NGAP (5G AMF-gNodeB)
+38422 # XnAP (5G gNodeB-gNodeB)
+38462 # E1AP (5G gNB-CU-CP to gNB-CU-UP)
+38472 # F1AP (5G gNB-CU to gNB-DU)

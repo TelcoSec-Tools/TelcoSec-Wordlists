@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Open5GS SCTP",
+    "vendor": "Open5GS",
+    "version_hint": "2.7.x",
+    "rwnd": 106496,
+    "outbound_streams": 10,
+    "inbound_streams": 10,
+    "supported_extensions": [130, 192, 15, 193, 128],
+    "parameter_order": [7, 32768, 32776, 49152],
+    "cookie_length_range": [160, 280]
+  },
+  {
+    "name": "free5GC SCTP",
+    "vendor": "free5GC",
+    "version_hint": "3.x/4.x",
+    "rwnd": 106496,
+    "outbound_streams": 32,
+    "inbound_streams": 32,
+    "supported_extensions": [130, 192],
+    "cookie_length_range": [160, 280]
+  },
+  {
+    "name": "usrsctp (WebRTC / User-space)",
+    "vendor": "sctplab",
+    "version_hint": "0.9.x",
+    "rwnd": 262144,
+    "outbound_streams": 2048,
+    "inbound_streams": 2048,
+    "supported_extensions": [130, 192, 15, 193, 128, 129],
+    "cookie_length_range": [96, 160]
+  },
+  {
+    "name": "Cisco Ultra Packet Core",
+    "vendor": "Cisco",
+    "version_hint": "StarOS",
+    "rwnd": 65535,
+    "outbound_streams": 16,
+    "inbound_streams": 16,
+    "supported_extensions": [192, 15],
+    "cookie_length_range": [32, 96]
+  },
+  {
+    "name": "ZTE ZXUN Core",
+    "vendor": "ZTE",
+    "version_hint": "v5+",
+    "rwnd": 131072,
+    "outbound_streams": 32,
+    "inbound_streams": 32,
+    "supported_extensions": [192, 193, 128],
+    "cookie_length_range": [48, 128]
+  },
+  {
+    "name": "F5 BIG-IP SCTP",
+    "vendor": "F5 Networks",
+    "version_hint": "TMOS",
+    "rwnd": 65535,
+    "outbound_streams": 64,
+    "inbound_streams": 64,
+    "supported_extensions": [192],
+    "cookie_length_range": [32, 80]
+  }
+]

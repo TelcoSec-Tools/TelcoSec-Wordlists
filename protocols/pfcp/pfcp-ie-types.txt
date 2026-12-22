@@ -1,0 +1,61 @@
+# TelcoSec Academy - https://app.telcosec.net/
+# 3GPP TS 29.244 PFCP Information Element (IE) Types
+1 # Create PDR
+2 # PDI
+3 # Create FAR
+4 # Forwarding Parameters
+6 # Create URR
+7 # Create QER
+8 # Created PDR
+10 # Update PDR
+11 # Update FAR
+12 # Update Forwarding Parameters
+13 # Update BAR (Session Report Response)
+14 # Update URR
+15 # Update QER
+16 # Remove PDR
+17 # Remove FAR
+18 # Remove URR
+19 # Cause
+20 # Source Interface
+21 # F-TEID
+22 # Network Instance
+23 # SDF Filter
+24 # Application ID
+25 # Gate Status
+26 # MBR
+27 # GBR
+28 # QER Correlation ID
+29 # Precedence
+30 # Transport Level Marking
+37 # Load Control Information
+39 # Overload Control Information
+42 # Apply Action
+44 # Destination Interface
+45 # UE IP Address
+50 # Session Report
+56 # PDR ID
+57 # F-SEID
+60 # Node ID
+61 # PFD Contents
+62 # Measurement Method
+63 # Usage Report Trigger
+66 # Reporting Triggers
+70 # Volume Threshold
+71 # Time Threshold
+78 # Report Type
+80 # Offending IE
+83 # Outer Header Removal
+84 # Outer Header Creation
+85 # Create BAR
+96 # Recovery Time Stamp
+108 # FAR ID
+109 # QER ID
+110 # URR ID
+113 # QFI
+115 # BAR ID
+116 # UP Function Features
+117 # CP Function Features
+141 # User ID (IMSI / IMEI / MSISDN / NAI)
+159 # DNN
+179 # S-NSSAI

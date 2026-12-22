@@ -1,0 +1,15 @@
+# TelcoSec Academy - https://app.telcosec.net/
+# Realistic Telecom Honeypot Decoy Identities (MME/AMF/DRA/STP/HLR)
+stp-01.ss7.core.local # STP M3UA Primary
+stp-02.ss7.core.local # STP M3UA Secondary
+hlr-01.ss7.core.local # HLR MAP Primary
+dra-01.epc.core.local # DRA Diameter Primary
+dra-02.ipx.core.local # DRA IPX Edge
+mme-01.epc.core.local # 4G LTE MME Primary
+mme-02.epc.core.local # 4G LTE MME Secondary
+amf-01.5gc.core.local # 5G SA AMF Primary
+amf-02.5gc.core.local # 5G SA AMF Secondary
+smf-01.5gc.core.local # 5G SMF N4 PFCP
+upf-01.5gc.core.local # 5G UPF N4 PFCP
+sgw-01.epc.core.local # 4G S-GW S11 GTPv2-C
+pgw-01.epc.core.local # 4G P-GW S5/S8 GTPv2-C

@@ -1,0 +1,49 @@
+# TelcoSec Academy - https://app.telcosec.net/
+# 3GPP TS 36.413 S1AP Elementary Procedures
+0 # Handover Preparation
+1 # Handover Resource Allocation
+2 # Handover Notification
+3 # Path Switch Request
+4 # Handover Cancellation
+5 # E-RAB Setup
+6 # E-RAB Modify
+7 # E-RAB Release
+8 # E-RAB Release Indication
+9 # Initial UE Message
+10 # Downlink NAS Transport
+11 # Uplink NAS Transport
+12 # NAS Non Delivery Indication
+13 # Error Indication
+14 # No Data
+15 # Reset
+16 # Paging
+17 # S1 Setup
+18 # UE Context Release Request
+19 # UE Context Modification
+20 # UE Context Release
+21 # ENB Status Transfer
+22 # MME Status Transfer
+23 # Write Replace Warning
+24 # ENB Configuration Update
+25 # MME Configuration Update
+26 # Overload Start
+27 # Overload Stop
+28 # S1 CDMA2000 Tunneling
+29 # UE Capability Info Indication
+30 # ENB Direct Information Transfer
+31 # MME Direct Information Transfer
+32 # UE Context Modification Indication
+33 # Private Message
+34 # Configuration Transfer
+35 # LPPa Transport
+36 # Kill
+37 # UE Context Suspension
+38 # UE Context Resume
+39 # Connection Establishment Indication
+40 # NAS Delivery Indication
+41 # Retrieve UE Information
+42 # UE Information Transfer
+43 # eNB CP Relocation Indication
+44 # MME CP Relocation Indication
+45 # Secondary RAT Data Usage Report
+46 # UE Context Modification Confirm
