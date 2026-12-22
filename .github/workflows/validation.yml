@@ -41,3 +41,27 @@ jobs:
               exit 1
             fi
           done
+
+      - name: Validate DNS Label Syntax (dns/ and apns/)
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          label_re = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
+          errors = []
+          for root in ("dns", "apns"):
+              p = pathlib.Path(root)
+              if not p.exists():
+                  continue
+              for f in sorted(p.rglob("*.txt")):
+                  for idx, raw in enumerate(f.read_text().splitlines(), 1):
+                      line = raw.split("#", 1)[0].strip()
+                      if not line:
+                          continue
+                      for part in line.split("."):
+                          if not label_re.match(part):
+                              errors.append(f"{f}:{idx}: invalid DNS label {part!r} in {line!r}")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All dns/ and apns/ labels valid (RFC 1035/1123).")
+          PY

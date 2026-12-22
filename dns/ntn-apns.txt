@@ -1,0 +1,12 @@
+# TelcoSec Academy - https://app.telcosec.net/
+
+ntn
+sat
+sos.ntn
+d2c
+iot.ntn
+nbiot.ntn
+emtc
+maritime
+aero
+backhaul
